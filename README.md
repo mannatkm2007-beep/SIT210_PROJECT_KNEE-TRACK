@@ -3,8 +3,6 @@
 A low-cost, fault-tolerant, dual-node system that monitors knee gait for osteoarthritis rehabilitation.
 Built for **SIT210/730 Embedded Systems Development** (Task 11.1HD, project SIH25004) by Harsimran Kaur.
 
-- Report: _[add link]_
-- Demo video: _[add link]_
 
 > **KneeTrack is a research prototype, not a medical device, and it does not diagnose anything.**
 > Reference ranges are provisional. The "mild" and "significant" gait classes used for development
